@@ -1,0 +1,30 @@
+{
+    "provider": "dashscope",
+    "openai": {
+        "api_key": "",
+        "api_base": "https://api.openai.com/v1",
+        "model": "text-embedding-ada-002"
+    },
+    "dashscope": {
+        "api_key": "sk-3db4ed21d4b34930a22b59b4cf82cca5",
+        "model": "text-embedding-v4"
+    },
+    "ollama": {
+        "base_url": "http://localhost:11434",
+        "model": "nomic-embed-text"
+    },
+    "huggingface": {
+        "api_key": "",
+        "model": "sentence-transformers/all-MiniLM-L6-v2"
+    },
+    "config": {
+        "model": "text-embedding-v4",
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "max_completion_tokens": 1024,
+        "thinking": "disabled"
+    },
+    "sp": "embedding configuration file, not an agent node",
+    "up": "embedding configuration",
+    "tools": []
+}
